@@ -1,0 +1,186 @@
+/****** For Every Page Code ******/
+html{ width: 100% ;
+    height: 100vh;
+    background: #dff8ee;
+    background-position: center;
+    background-size: cover;
+    font-family: sans-serif;
+}
+body{
+  margin:0;
+}
+.link{
+    width:fit-content;
+    height:fit-content;
+    padding:10px;
+    margin:10px;
+    text-align: center;
+    
+}
+.A, .B, .C, .D {
+    text-decoration: none;
+    color: black;
+    padding: 15px 25px;
+    text-decoration: none;
+    transition: 0.84s;
+
+}
+nav a:hover {
+  background-color: #861211;
+}
+
+nav{
+    width: 100%;
+    height: 40px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #2b7574;
+    padding: 10px 0;
+
+
+}
+
+h1 {
+  background-color: #0e2931;
+  color: white;
+  text-align: center;
+  padding: 40px;
+  margin: 0;
+}
+
+.link a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-size: 16px;
+}
+.link a:hover {
+  text-decoration: underline;
+}
+footer {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    
+    background-color: #2d6a6d;
+    color: white;
+    text-align: center;
+
+
+}
+/****** First Page (Only) starts here ******/
+.mainC {
+margin-left: 30px;
+    
+}
+li{
+    font-weight: 700;
+    font-size: 25px;
+   
+}
+.mainH{
+    font-weight: 700;
+    font-size: 30px;
+
+    text-align: center;
+    
+}
+/****** Second Page (Only) starts here ******/
+.courseT {
+    border: solid 2px rgba(255, 255, 255, 0.3);
+    width: 95%;
+    max-width: 900px;
+    border-spacing: 0px;
+    padding: 0;
+    margin: 20px auto;
+    background-color: #12484c;
+    overflow-x: auto;
+}
+
+th {
+    background: #12484c;
+    color: white;
+    height: 48px;
+    width: auto;
+    min-width: 80px;
+    border: 1px solid black;
+    padding: 8px 12px;
+    text-align: left;
+}
+
+td {
+    background: #2b7574;
+    color: white;
+    height: auto;
+    padding: 12px;
+    width: auto;
+    border: 1px solid black;
+}
+h3{
+    font-weight: 600;
+    font-size: 29px;
+    text-align: center;
+    margin-right: 0;
+}
+/****** THird Page (Only) starts here ******/
+.MainForm{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+
+}
+.form1 {
+background-color:#0d6067 ;
+display: flex;
+flex-wrap: wrap;
+flex-direction: column;
+Gap: 5px;
+width: 52%;   
+padding: 10px;
+}
+.form1 input {
+    height: 40px;
+    flex-grow: 1;
+}
+textarea {
+    height: 90px;
+    flex-grow: 1;
+}
+.submitB{
+    flex-grow: 1;
+    height:60px
+}
+.submitB:hover{
+    cursor:pointer;
+}
+h4{
+    font-weight: 700;
+    font-size: 30px;
+    text-align: center;
+}
+/****** Fourth Page (Only) starts here ******/
+.body123{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+
+}
+.form2 {
+background-color:#0d6067 ;
+display: flex;
+flex-wrap: wrap;
+flex-direction: column;
+Gap: 5px;
+width: 42%;   
+padding: 10px;
+margin-top: 70px;
+}
+h5{
+max-height: 1px;
+    font-weight: 700;
+    font-size: 30px;
+    text-align: center
+}
